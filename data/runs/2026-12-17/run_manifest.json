@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T19:05:10.548218Z",
+  "generated_at": "2026-12-17T15:19:01.085888Z",
   "run_date": "2026-12-17",
   "run_date_taipei": "2026-12-17",
   "timezone": "Asia/Taipei",
-  "scheduled_utc": "2026-12-16T19:04:53.737455Z",
-  "run_id": "2026-12-17-production-1a90ba83e46a",
-  "source_hash": "1a90ba83e46aa3349084344673486b29ba5aec0588244f358975eaa1a4e579ec",
+  "scheduled_utc": "2026-12-17T15:18:46.084652Z",
+  "run_id": "2026-12-17-production-d11120f9cfdb",
+  "source_hash": "d11120f9cfdbac9a603500e86edfdf28f06da200affe078e96ee4027b5782219",
   "source_hash_version": 1,
   "status": "ok",
   "error": "",
@@ -24,21 +24,21 @@
     "l1_hits": 0,
     "l2_hits": 0,
     "apify_hits": 0,
-    "llm_calls": 5,
-    "total_calls": 5
+    "llm_calls": 4,
+    "total_calls": 4
   },
   "history": {
     "status": "ok",
     "weekly_points": 1,
     "source_dates": [],
     "missing_dates": [
+      "2026-12-16",
       "2026-12-15",
       "2026-12-14",
       "2026-12-13",
       "2026-12-12",
       "2026-12-11",
-      "2026-12-10",
-      "2026-12-09"
+      "2026-12-10"
     ]
   },
   "quality": {
@@ -47,8 +47,8 @@
       "total_posts": 39,
       "platform_count": 3,
       "platform_counts": {
-        "instagram": 2,
-        "youtube": 1,
+        "youtube": 2,
+        "facebook": 1,
         "bahamut": 36
       },
       "source_count": 2,
@@ -141,10 +141,10 @@
     "schema_version": 1,
     "selection_truth": "source selection only; raw sources retained",
     "total_input_posts": 39,
-    "unique_posts": 4,
-    "duplicate_posts": 35,
-    "llm_selected_posts": 4,
-    "local_only_posts": 35,
+    "unique_posts": 3,
+    "duplicate_posts": 36,
+    "llm_selected_posts": 3,
+    "local_only_posts": 36,
     "max_llm_items": 18,
     "budget_remaining": 20,
     "selection_reasons": [
@@ -153,17 +153,18 @@
     ],
     "reason_counts": {
       "duplicate_signature": 0,
-      "duplicate_url": 35,
-      "llm_selected": 4,
+      "duplicate_url": 36,
+      "llm_selected": 3,
       "low_signal_local_only": 0,
       "topn_overflow": 0
     },
     "selected_platform_counts": {
-      "instagram": 2,
       "youtube": 1,
+      "facebook": 1,
       "bahamut": 1
     },
     "local_only_platform_counts": {
+      "youtube": 1,
       "bahamut": 35
     }
   },
@@ -172,16 +173,16 @@
     "enrichment_truth": "raw-free enrichment snapshot only",
     "queue_available": true,
     "queue_ref": "data/enrichment_queue/2026-12-17/enrichment_queue.json",
-    "queue_digest": "365de4978ef02a25",
-    "source_count": 35,
+    "queue_digest": "b5a3c150781a293f",
+    "source_count": 36,
     "eligible_posts": 0,
-    "skipped_posts": 35,
+    "skipped_posts": 36,
     "enriched_posts": 0,
     "artifact_retention_days": 3,
     "replay_status": "no_eligible",
     "eligible_reason_counts": {},
     "skipped_reason_counts": {
-      "duplicate_url": 35
+      "duplicate_url": 36
     },
     "budget_decision": "call_llm",
     "budget_reason": "budget_available",
