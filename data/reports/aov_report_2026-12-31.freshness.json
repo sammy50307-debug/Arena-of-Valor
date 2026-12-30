@@ -1,0 +1,19 @@
+{
+  "report_date": "2026-12-31",
+  "top5_hash": "41f4341447d90ae5",
+  "news_count": 5,
+  "yaya_count": 3,
+  "news_urls": [
+    "https://forum.gamer.com.tw/C.php?bsn=30518&snA=54182&tnum=233",
+    "https://forum.gamer.com.tw/C.php?bsn=30518&snA=60288&tnum=3",
+    "https://forum.gamer.com.tw/C.php?bsn=30518&snA=60922&tnum=2",
+    "https://forum.gamer.com.tw/C.php?bsn=30518&snA=63640&tnum=84",
+    "https://forum.gamer.com.tw/C.php?bsn=30518&snA=64211&tnum=1"
+  ],
+  "yaya_urls": [
+    "https://forum.gamer.com.tw/C.php?bsn=30518&snA=60722&tnum=16",
+    "https://forum.gamer.com.tw/C.php?bsn=30518&snA=62828&tnum=3",
+    "https://forum.gamer.com.tw/C.php?bsn=30518&snA=63343&tnum=1"
+  ],
+  "oldest_age_days": null
+}
