@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T16:53:28.850319Z",
+  "generated_at": "2027-01-02T15:42:13.666414Z",
   "run_date": "2027-01-02",
   "run_date_taipei": "2027-01-02",
   "timezone": "Asia/Taipei",
-  "scheduled_utc": "2027-01-01T16:53:16.186960Z",
-  "run_id": "2027-01-02-production-c34d4ee8eb3a",
-  "source_hash": "c34d4ee8eb3aca4b71229355882da859c10f0c8e47a47fd41cc170f2ed71a5d3",
+  "scheduled_utc": "2027-01-02T15:42:00.966903Z",
+  "run_id": "2027-01-02-production-1396ee82ff23",
+  "source_hash": "1396ee82ff231274cda55d21aaada194aad2cf703971ebfcdcae2be90f812e24",
   "source_hash_version": 1,
   "status": "ok",
   "error": "",
@@ -32,23 +32,22 @@
     "weekly_points": 1,
     "source_dates": [],
     "missing_dates": [
+      "2027-01-01",
       "2026-12-31",
       "2026-12-30",
       "2026-12-29",
       "2026-12-28",
       "2026-12-27",
-      "2026-12-26",
-      "2026-12-25"
+      "2026-12-26"
     ]
   },
   "quality": {
     "source_health": {
       "status": "ok",
       "total_posts": 42,
-      "platform_count": 3,
+      "platform_count": 2,
       "platform_counts": {
-        "facebook": 2,
-        "instagram": 1,
+        "instagram": 3,
         "bahamut": 39
       },
       "source_count": 2,
@@ -58,7 +57,7 @@
       "version": 1,
       "status": "pass",
       "total_posts": 42,
-      "platform_count": 3,
+      "platform_count": 2,
       "source_count": 2,
       "has_report": true,
       "has_analysis": true,
@@ -159,8 +158,7 @@
       "topn_overflow": 0
     },
     "selected_platform_counts": {
-      "facebook": 2,
-      "instagram": 1,
+      "instagram": 3,
       "bahamut": 1
     },
     "local_only_platform_counts": {
@@ -172,7 +170,7 @@
     "enrichment_truth": "raw-free enrichment snapshot only",
     "queue_available": true,
     "queue_ref": "data/enrichment_queue/2027-01-02/enrichment_queue.json",
-    "queue_digest": "e4ebe97b5431173f",
+    "queue_digest": "1e9cea1b7e07cc40",
     "source_count": 38,
     "eligible_posts": 0,
     "skipped_posts": 38,
